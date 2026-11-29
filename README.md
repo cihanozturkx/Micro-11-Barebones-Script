@@ -23,7 +23,6 @@ This PowerShell script was written by "mackyreddy", the maker of Windows Micro 1
 - There are also StartAllBack versions of the script. But I don't share them here because I am not sure if GitHub allows it or not. It's a third-party app.
 - WinRE, Windows Defender, Windows Updates are removed. No support for recovery, updates and servicing.
 - You can try running script on debloated Windows. But you will face DISM errors since DISM relies on WinSxS. A stock Windows is recommended.
-- To disable ESD compression, you can replace "compress:recovery" values ​​in the script with "compress:max" or "compress:fast"
 
 ## 🔀 Workflow
 <details>
