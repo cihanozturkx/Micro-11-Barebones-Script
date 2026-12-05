@@ -16,18 +16,24 @@ This PowerShell script was written by "mackyreddy", the maker of Windows Micro 1
 - Supports both x64 and ARM64 ISOs
 
 ## 💻 Requirements
-- Windows 11 ISO
 - Stock Windows 11
 - PowerShell 7.7
+- Windows 11 24H2+ ISO
 
-## 📝 Notes
-- Tested on Windows 11 Home 26H2: The ISO file is 1.07 GB and the total installation size came around 3.80 GB
-- Always test it on VM first
-- No GUI or selections other than choosing image and edition
-- StartAllBack versions are not shared on GitHub
-- WinRE, Windows Defender, Windows Updates are removed. No support for recovery, updates and servicing
-- You can try running script on debloated Windows. But you will face DISM errors since DISM relies on WinSxS. A stock Windows is recommended
-- Will occasionally prepare an ADK version of the script to resolve the DISM issues so you can use it on debloated Windows too
+## ❌ Not Supported
+- Windows 10 ISOs
+- Windows Defender
+- Windows Updates
+- Windows Recovery
+- Servicing
+- Live Editing
+
+## 📍 Usage
+- Place the folder containing the script onto the C: drive
+- Mount the ISO
+- Launch the script using the command in the text file
+- Choose drive and edition
+- All steps are fully automated after that, generated ISO will be on your script folder
 
 ## 🔀 Workflow
 <details>
